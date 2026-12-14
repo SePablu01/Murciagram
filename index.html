@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Viewport estricto según requisitos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    
+    <!-- SEO Básico -->
+    <title>MurciaGram | Descubre el Patrimonio de la Región de Murcia</title>
+    <meta name="description" content="Explora los rincones más emblemáticos, patrimonio histórico, natural y gastronómico de los municipios de la Región de Murcia en MurciaGram.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Consejería de Turismo de la Región de Murcia">
+
+    <!-- Open Graph (Redes Sociales) -->
+    <meta property="og:title" content="MurciaGram - El Pinterest de la Región de Murcia">
+    <meta property="og:description" content="Inspiración visual sobre los mejores destinos turísticos, culturales y naturales de Murcia.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:image" content="assets/img/murcia-desktop.jpg">
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Murcia<span>Gram</span></h1>
+        <p>Inspiración visual de la Región de Murcia</p>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#galeria">Explorar</a></li>
+                <li><a href="#patrimonio">Patrimonio</a></li>
+                <li><a href="#costa">Costa Cálida</a></li>
+                <li><a href="#interior">Interior</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <aside class="sidebar-filters" aria-label="Filtros y categorías">
+        <h2>Categorías</h2>
+        <nav aria-label="Filtro por temáticas">
+            <ul>
+                <li><a href="#todos" class="active">Todos los municipios</a></li>
+                <li><a href="#historia">Historia y Cultura</a></li>
+                <li><a href="#naturaleza">Espacios Naturales</a></li>
+                <li><a href="#gastronomia">Gastronomía</a></li>
+            </ul>
+        </nav>
+        <section class="info-box">
+            <h3>Turismo Sostenible</h3>
+            <p>Descubre los 45 municipios de la Región de Murcia respetando su entorno natural y cultural.</p>
+        </section>
+    </aside>
+
+    <main id="galeria" class="gallery-container">
+        
+        <!-- TARJETA 1: MURCIA -->
+        <article class="pin-card" data-id="murcia">
+            <!-- Checkbox oculto para simular interacción permanente en CSS puro -->
+            <input type="checkbox" id="like-murcia" class="like-checkbox" aria-label="Marcar Murcia como favorita">
+            
+            <figure class="pin-media">
+                <picture>
+                    <source media="(width <= 600px)" srcset="assets/img/murcia-mobile.jpg">
+                    <img src="assets/img/murcia-desktop.jpg" alt="Catedral de Santa María en Murcia" loading="lazy">
+                </picture>
+                
+                <!-- Capa de interacción estilo Pinterest -->
+                <figcaption class="pin-overlay">
+                    <p class="pin-desc">Catedral de Santa María y el Real Casino, joyas del barroco y eclecticismo en la capital.</p>
+                    <menu class="pin-actions">
+                        <li>
+                            <label for="like-murcia" class="btn-like" title="Me gusta">
+                                ♥ <span>Me gusta</span>
+                            </label>
+                        </li>
+                        <li>
+                            <a href="https://www.turismodemurcia.es" target="_blank" rel="noopener noreferrer" class="btn-ext" title="Web oficial de Murcia">
+                                ↗ Web oficial
+                            </a>
+                        </li>
+                    </menu>
+                </figcaption>
+            </figure>
+
+            <footer class="pin-footer">
+                <h2>Murcia</h2>
+                <span class="badge">Huerta y Barroco</span>
+            </footer>
+        </article>
+
+        <!-- TARJETA 2: CARTAGENA -->
+        <article class="pin-card" data-id="cartagena">
+            <input type="checkbox" id="like-cartagena" class="like-checkbox" aria-label="Marcar Cartagena como favorita">
+            
+            <figure class="pin-media">
+                <picture>
+                    <source media="(width <= 600px)" srcset="assets/img/cartagena-mobile.jpg">
+                    <img src="assets/img/cartagena-desktop.jpg" alt="Teatro Romano de Cartagena" loading="lazy">
+                </picture>
+                
+                <figcaption class="pin-overlay">
+                    <p class="pin-desc">Más de 3.000 años de historia junto al Mediterráneo con su icónico Teatro Romano.</p>
+                    <menu class="pin-actions">
+                        <li>
+                            <label for="like-cartagena" class="btn-like" title="Me gusta">
+                                ♥ <span>Me gusta</span>
+                            </label>
+                        </li>
+                        <li>
+                            <a href="https://turismo.cartagena.es" target="_blank" rel="noopener noreferrer" class="btn-ext" title="Web oficial de Cartagena">
+                                ↗ Web oficial
+                            </a>
+                        </li>
+                    </menu>
+                </figcaption>
+            </figure>
+
+            <footer class="pin-footer">
+                <h2>Cartagena</h2>
+                <span class="badge">Ciudad Trimilenaria</span>
+            </footer>
+        </article>
+
+        <!-- TARJETA 3: LORCA -->
+        <article class="pin-card" data-id="lorca">
+            <input type="checkbox" id="like-lorca" class="like-checkbox" aria-label="Marcar Lorca como favorita">
+            
+            <figure class="pin-media">
+                <picture>
+                    <source media="(width <= 600px)" srcset="assets/img/lorca-mobile.jpg">
+                    <img src="assets/img/lorca-desktop.jpg" alt="Castillo de Lorca, Fortaleza del Sol" loading="lazy">
+                </picture>
+                
+                <figcaption class="pin-overlay">
+                    <p class="pin-desc">La Ciudad del Sol, dominada por su imponente fortaleza medieval y su Semana Santa.</p>
+                    <menu class="pin-actions">
+                        <li>
+                            <label for="like-lorca" class="btn-like" title="Me gusta">
+                                ♥ <span>Me gusta</span>
+                            </label>
+                        </li>
+                        <li>
+                            <a href="https://www.lorcaturismo.es" target="_blank" rel="noopener noreferrer" class="btn-ext" title="Web oficial de Lorca">
+                                ↗ Web oficial
+                            </a>
+                        </li>
+                    </menu>
+                </figcaption>
+            </figure>
+
+            <footer class="pin-footer">
+                <h2>Lorca</h2>
+                <span class="badge">Fortaleza del Sol</span>
+            </footer>
+        </article>
+
+        <!-- TARJETA 4: CARAVACA DE LA CRUZ -->
+        <article class="pin-card" data-id="caravaca">
+            <input type="checkbox" id="like-caravaca" class="like-checkbox" aria-label="Marcar Caravaca como favorita">
+            
+            <figure class="pin-media">
+                <picture>
+                    <source media="(width <= 600px)" srcset="assets/img/caravaca-mobile.jpg">
+                    <img src="assets/img/caravaca-desktop.jpg" alt="Basílica de la Vera Cruz en Caravaca" loading="lazy">
+                </picture>
+                
+                <figcaption class="pin-overlay">
+                    <p class="pin-desc">Ciudad Santa de peregrinación y naturaleza pura en las Fuentes del Marqués.</p>
+                    <menu class="pin-actions">
+                        <li>
+                            <label for="like-caravaca" class="btn-like" title="Me gusta">
+                                ♥ <span>Me gusta</span>
+                            </label>
+                        </li>
+                        <li>
+                            <a href="https://www.turismocaravaca.com" target="_blank" rel="noopener noreferrer" class="btn-ext" title="Web oficial de Caravaca">
+                                ↗ Web oficial
+                            </a>
+                        </li>
+                    </menu>
+                </figcaption>
+            </figure>
+
+            <footer class="pin-footer">
+                <h2>Caravaca de la Cruz</h2>
+                <span class="badge">Ciudad Santa</span>
+            </footer>
+        </article>
+
+        <!-- TARJETA 5: ÁGUILAS -->
+        <article class="pin-card" data-id="aguilas">
+            <input type="checkbox" id="like-aguilas" class="like-checkbox" aria-label="Marcar Águilas como favorita">
+            
+            <figure class="pin-media">
+                <picture>
+                    <source media="(width <= 600px)" srcset="assets/img/aguilas-mobile.jpg">
+                    <img src="assets/img/aguilas-desktop.jpg" alt="Bahía de Águilas y Castillo de San Juan" loading="lazy">
+                </picture>
+                
+                <figcaption class="pin-overlay">
+                    <p class="pin-desc">Calas vírgenes en Cuatro Calas, carnaval de interés turístico y el Castillo de San Juan.</p>
+                    <menu class="pin-actions">
+                        <li>
+                            <label for="like-aguilas" class="btn-like" title="Me gusta">
+                                ♥ <span>Me gusta</span>
+                            </label>
+                        </li>
+                        <li>
+                            <a href="https://www.aguilas.es" target="_blank" rel="noopener noreferrer" class="btn-ext" title="Web oficial de Águilas">
+                                ↗ Web oficial
+                            </a>
+                        </li>
+                    </menu>
+                </figcaption>
+            </figure>
+
+            <footer class="pin-footer">
+                <h2>Águilas</h2>
+                <span class="badge">Costa Cálida</span>
+            </footer>
+        </article>
+
+        <!-- TARJETA 6: JUMILLA -->
+        <article class="pin-card" data-id="jumilla">
+            <input type="checkbox" id="like-jumilla" class="like-checkbox" aria-label="Marcar Jumilla como favorita">
+            
+            <figure class="pin-media">
+                <picture>
+                    <source media="(width <= 600px)" srcset="assets/img/jumilla-mobile.jpg">
+                    <img src="assets/img/jumilla-desktop.jpg" alt="Viñedos y Castillo de Jumilla" loading="lazy">
+                </picture>
+                
+                <figcaption class="pin-overlay">
+                    <p class="pin-desc">Tierra de vinos con Denominación de Origen Protegida y paisajes de sierra en el Altiplano.</p>
+                    <menu class="pin-actions">
+                        <li>
+                            <label for="like-jumilla" class="btn-like" title="Me gusta">
+                                ♥ <span>Me gusta</span>
+                            </label>
+                        </li>
+                        <li>
+                            <a href="https://www.jumillaturismo.es" target="_blank" rel="noopener noreferrer" class="btn-ext" title="Web oficial de Jumilla">
+                                ↗ Web oficial
+                            </a>
+                        </li>
+                    </menu>
+                </figcaption>
+            </figure>
+
+            <footer class="pin-footer">
+                <h2>Jumilla</h2>
+                <span class="badge">Enoturismo</span>
+            </footer>
+        </article>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 MurciaGram - Consejería de Turismo de la Región de Murcia. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
